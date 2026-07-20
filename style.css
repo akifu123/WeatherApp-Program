@@ -1,0 +1,100 @@
+body{
+    
+    font-family: arial,sans-serif;
+    background-color: rgb(225, 228, 230);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.weatherForm{
+    margin: 20px;
+}
+.cityInput{
+    padding:10px;
+    font-size: 2rem;
+    font-weight: bold;
+    border: 2px solid hsla(240, 73%, 44%, 0.348);
+    border-radius: 5px;
+    margin: 10px;
+    width: 300px;
+}
+button[type="submit"]{
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 2rem;
+   
+    border: none;
+    border-radius: 10px;
+    color: hsl(0, 0%, 100%);
+    background-color:hsl(240, 94%, 54%) ;
+    font-family: sans-serif,arial;
+   
+    transition: opacity 0.5s ease-in-out;
+    cursor: pointer;
+
+}
+
+
+button[type="submit"]:hover{
+    background-color: hsl(240, 94%, 64%);
+    
+    
+}
+button[type="submit"]:active{
+    background-color: hsl(240, 94%, 74%);
+    
+    
+}
+.card{
+    background: linear-gradient(180deg, hsl(209, 49%, 55%),hsl(204, 52%, 63%));
+    padding: 50px;
+    box-shadow: 2px 2px 5px;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+h1{
+    font-size: 3.5rem;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-family:   'SF Pro Display', sans-serif;
+}
+p{
+    font-size: 1.5rem;
+    margin: 5px 0px;
+    color: white;
+    font-family:  'SF Pro Display', sans-serif;
+}
+.cityDisplay{
+    font-size: 1rem;
+    color: white;
+    margin-bottom: 25px;
+
+}
+.tempDisplay{
+    font-size:4.5rem ;
+    color: white;
+    margin-bottom: 25px;
+}
+.humDisplay{
+    margin-bottom: 25px;
+}
+.descDisplay{
+    color: white;
+    
+    font-size: 2rem;
+}
+.weatherEmoji{
+    margin: 0;
+    font-size: 7.5rem;
+}
+.errorDisplay{
+    font-size: 1.5rem;
+    margin: 5px 0px;
+    color: white;
+    margin: 0;
+    color: white;
+}
